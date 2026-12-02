@@ -1,48 +1,55 @@
 # Anton Shuleshov
 
-### Business & Data Analyst | Business Intelligence | Commercial Analytics
+**Business & Data Analytics | Business Intelligence | Commercial Analytics**
 
-📍 North Holland, Netherlands · [LinkedIn](https://www.linkedin.com/in/antonshuleshov/)
+North Holland, Netherlands · [LinkedIn](https://www.linkedin.com/in/antonshuleshov/) · [All projects](https://github.com/anton-shuleshov?tab=repositories)
 
-I combine **10+ years of experience in marketing, business development and commercial analysis** with practical skills in **Power BI, SQL, DAX and data modelling**. My focus is turning business questions into clear KPIs, reliable reporting and actionable insights.
+I combine 10+ years of professional experience in marketing and business development, including commercial analysis and management reporting, with hands-on analytics projects. My focus is translating business questions into reliable KPIs, clear reporting and actionable insights.
 
-Currently studying **Post-HBO Big Data Business Analist at Inholland Academy**, Netherlands.
+Currently studying **Post-HBO Big Data Business Analist at Inholland Academy**. Interested in Data Analyst, BI Analyst, Business Analyst, Reporting Analyst and Commercial / Marketing Analytics roles in the Netherlands.
 
 ## Featured projects
 
-### [Mr.Doors — Commercial Intelligence & Business Performance](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi)
+### 1. [Dutch Housing Market Intelligence](https://github.com/anton-shuleshov/dutch-housing-market-intelligence)
 
-[![Mr.Doors executive dashboard](https://raw.githubusercontent.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi/main/04_Dashboards/01_Executive_Overview.png)](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi)
+**R · SQL / SQLite · Python · CBS API · GitHub Actions · Power BI model**
 
-**Power BI · SQL · DAX · Commercial Analytics**
+[![Housing transaction price trends](https://raw.githubusercontent.com/anton-shuleshov/dutch-housing-market-intelligence/main/assets/housing-trend.svg)](https://anton-shuleshov.github.io/dutch-housing-market-intelligence/)
 
-An eight-page business intelligence report covering sales, finance, customers, marketing and operations for the **2020–2021 reporting period**. Built in 2026, it includes analytical SQL, source datasets, data documentation and validation results.
+An end-to-end public-data study of housing affordability and access in Noord-Holland: 44 municipalities, provincial and national benchmarks, 506 region-year observations, 2015–2025 with separate 2026 market updates. Includes a multilingual atlas, financing simulator, reproducible reports, scheduled CBS ingestion and automated quality checks.
 
-**Business perspective:** revenue of approximately **₽132.15M**, a **31.4% gross margin**, and **61.6% revenue-budget attainment** in the published dataset. The project connects performance indicators with management questions about profitability, budget variance and receivables.
+**Selected finding:** the provincial average transaction-price-to-median-disposable-household-income ratio reached 11.6 in 2025, compared with 9.7 nationally.
 
-### Other analytics projects
+[Live website](https://anton-shuleshov.github.io/dutch-housing-market-intelligence/) · [Interactive atlas](https://anton-shuleshov.github.io/dutch-housing-market-intelligence/atlas.html) · [Municipality explorer](https://anton-shuleshov.github.io/dutch-housing-market-intelligence/explorer.html) · [Code & methodology](https://github.com/anton-shuleshov/dutch-housing-market-intelligence) · [Data quality](https://github.com/anton-shuleshov/dutch-housing-market-intelligence/actions/workflows/data-quality.yml)
 
-| Project | Focus | Technologies |
+### 2. [Mr.Doors — Commercial Intelligence & Business Performance](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi)
+
+**Power BI · SQL · DAX · Business Performance**
+
+An eight-page portfolio case developed in 2026 for a 2020–2021 reporting scenario, drawing on my previous commercial experience. Covers sales, profitability, budgets, customer intelligence, marketing, operations and tenders. Includes SQL analysis, a SQLite database, KPI definitions and validation evidence. The provenance and redistribution rights of the underlying case data require confirmation.
+
+[Project documentation](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi) · [Dashboard gallery](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi/tree/main/04_Dashboards) · [SQL](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi/tree/main/02_SQL)
+
+## Additional projects
+
+| Project | Business or analytical focus | Tools |
 | --- | --- | --- |
-| [Sales Performance Dashboard](https://github.com/anton-shuleshov/powerbi-sales-performance-dashboard) | Sales KPIs, regional performance, profitability and customers | Power BI, Power Query, DAX |
-| [European National Anthems](https://github.com/anton-shuleshov/european-national-anthems-analytics) | Word-frequency analysis across four countries; Inholland coursework | Hadoop, Pig, Hive, Power BI |
-| [Music Store Intelligence](https://github.com/anton-shuleshov/music-store-commercial-intelligence) | Revenue, customer behaviour and music-catalog performance | Power BI, DAX |
+| [Sales Performance Dashboard](https://github.com/anton-shuleshov/powerbi-sales-performance-dashboard) | Sales, gross margin, regional performance, discount and customer KPIs | Power BI, Power Query, DAX |
+| [Music Store Intelligence](https://github.com/anton-shuleshov/music-store-commercial-intelligence) | Three-page commercial, customer and catalog analysis; revenue logic validation | Power BI, Power Query, DAX |
+| [European National Anthems](https://github.com/anton-shuleshov/european-national-anthems-analytics) | Four-country text analysis, word-frequency metrics and cross-language interpretation | Hadoop, Pig, Hive, Power BI |
 
-Each repository includes project documentation and available source files or report previews.
+The additional projects are educational portfolio cases. Report previews are static; editable Power BI files can be opened in Power BI Desktop where the complete project is available.
 
-## Skills
+## Skills and evidence
 
-| Area | Tools and strengths |
+| Area | Evidence in this portfolio |
 | --- | --- |
-| **Business intelligence** | Power BI, DAX, dashboards, KPI design and data storytelling |
-| **Data preparation & modelling** | Power Query, Excel, relational models, data validation |
-| **Data analysis** | SQL, exploratory analysis, commercial and customer insights |
-| **Big data & statistics (coursework)** | Hadoop, Apache Pig, HiveQL, R / RStudio |
+| Business intelligence | KPI design, Power BI, Power Query, DAX, reporting and data storytelling |
+| Data analysis | R, dplyr, ggplot2, SQL, SQLite, descriptive analysis and scenario modelling |
+| Data preparation & quality | Excel, relational and dimensional models, Python validation, CBS API ingestion |
+| Reproducible delivery | R Markdown, Git/GitHub, automated checks, GitHub Pages |
+| Big data coursework | Hadoop, Apache Pig, HiveQL |
 
-## Background & direction
+I bring a commercial background to analytics, with an interest in business performance, customer insights, marketing effectiveness and public-data research.
 
-My professional experience spans **marketing analytics, branding, business development and management reporting**, including work at **Mr.Doors (2019–2022)**. I bring an understanding of business stakeholders, commercial performance and decision-making to analytical projects.
-
-I am interested in **Business Analyst, BI Analyst, Reporting Analyst, Data Analyst and Commercial / Marketing Analytics** opportunities in the Netherlands.
-
-**[Connect on LinkedIn](https://www.linkedin.com/in/antonshuleshov/)** · **[Explore all repositories](https://github.com/anton-shuleshov?tab=repositories)**
+[Connect on LinkedIn](https://www.linkedin.com/in/antonshuleshov/) · [Explore repositories](https://github.com/anton-shuleshov?tab=repositories)
