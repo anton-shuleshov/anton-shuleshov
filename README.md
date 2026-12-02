@@ -26,11 +26,11 @@ An end-to-end public-data study of housing affordability and access in Noord-Hol
 
 **Power BI · SQL · DAX · Business Performance**
 
-An eight-page portfolio case developed in 2026 for a 2020–2021 reporting scenario, drawing on my previous commercial experience. Covers sales, profitability, budgets, customer intelligence, marketing, operations and tenders. Includes SQL analysis, a SQLite database, KPI definitions and validation evidence. The provenance and redistribution rights of the underlying case data require confirmation.
+An eight-page portfolio case developed in 2026 for a 2020–2021 reporting scenario, drawing on my previous commercial experience. Covers sales, profitability, budgets, customer intelligence, marketing, operations and tenders. Includes SQL analysis, a SQLite database, KPI definitions and automated data reconciliation. The provenance and redistribution rights of the underlying case data require confirmation.
 
-[Project documentation](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi) · [Dashboard gallery](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi/tree/main/04_Dashboards) · [SQL](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi/tree/main/02_SQL)
+[Project documentation](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi) · [Dashboard gallery](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi/tree/main/04_Dashboards) · [SQL](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi/tree/main/02_SQL) · [Data quality](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi/actions/workflows/data-quality.yml)
 
-## Additional projects
+## Earlier projects — learning portfolio
 
 | Project | Business or analytical focus | Tools |
 | --- | --- | --- |
@@ -38,7 +38,7 @@ An eight-page portfolio case developed in 2026 for a 2020–2021 reporting scena
 | [Music Store Intelligence](https://github.com/anton-shuleshov/music-store-commercial-intelligence) | Three-page commercial, customer and catalog analysis; revenue logic validation | Power BI, Power Query, DAX |
 | [European National Anthems](https://github.com/anton-shuleshov/european-national-anthems-analytics) | Four-country text analysis, word-frequency metrics and cross-language interpretation | Hadoop, Pig, Hive, Power BI |
 
-The additional projects are educational portfolio cases. Report previews are static; editable Power BI files can be opened in Power BI Desktop where the complete project is available.
+These earlier educational portfolio cases preserve the progression of my analytics training. Their original analytical results remain unchanged; maintenance focuses on documentation and reproducibility. Report previews are static; editable Power BI files can be opened in Power BI Desktop where the complete project is available.
 
 ## Skills and evidence
 
