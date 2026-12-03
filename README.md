@@ -30,6 +30,16 @@ An eight-page portfolio case developed in 2026 for a 2020–2021 reporting scena
 
 [Project documentation](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi) · [Dashboard gallery](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi/tree/main/04_Dashboards) · [SQL](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi/tree/main/02_SQL) · [Data quality](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi/actions/workflows/data-quality.yml)
 
+### 3. [Titanic — Beyond the Numbers](https://github.com/anton-shuleshov/titanic-survival-intelligence)
+
+**Python · R · SQL / SQLite · Statistical inference · Machine learning · Network analysis**
+
+A historical data investigation extending Inholland coursework into an interactive research portfolio: 1,309 passenger records, 26 charts, ticket-grain economics, missing-data bias, connected passenger groups, grouped model validation, calibration and explainability.
+
+**Selected finding:** shared-ticket pairs have 74.5% observed outcome concordance versus 57.2% under conditional randomization. The project explores why related observations and data leakage matter for reliable prediction.
+
+[Research & code](https://github.com/anton-shuleshov/titanic-survival-intelligence) · [Interactive website (once Pages is deployed)](https://anton-shuleshov.github.io/titanic-survival-intelligence/) · [Automated checks](https://github.com/anton-shuleshov/titanic-survival-intelligence/actions)
+
 ## Earlier projects — learning portfolio
 
 | Project | Business or analytical focus | Tools |
@@ -47,6 +57,7 @@ These earlier educational portfolio cases preserve the progression of my analyti
 | Business intelligence | KPI design, Power BI, Power Query, DAX, reporting and data storytelling |
 | Data analysis | R, dplyr, ggplot2, SQL, SQLite, descriptive analysis and scenario modelling |
 | Data preparation & quality | Excel, relational and dimensional models, Python validation, CBS API ingestion |
+| Predictive analytics | Grouped cross-validation, logistic regression, tree ensembles, calibration, linear SHAP and network analysis |
 | Reproducible delivery | R Markdown, Git/GitHub, automated checks, GitHub Pages |
 | Big data coursework | Hadoop, Apache Pig, HiveQL |
 
