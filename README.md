@@ -28,27 +28,42 @@ An end-to-end public-data study of housing affordability and access in Noord-Hol
 
 An eight-page portfolio case developed in 2026 for a 2020–2021 reporting scenario, drawing on my previous commercial experience. Covers sales, profitability, budgets, customer intelligence, marketing, operations and tenders. Includes SQL analysis, a SQLite database, KPI definitions and automated data reconciliation. The case uses commercial portfolio data supplied by the author, who confirms permission to publish it.
 
-[Project documentation](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi) · [Dashboard gallery](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi/tree/main/04_Dashboards) · [SQL](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi/tree/main/02_SQL) · [Data quality](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi/actions/workflows/data-quality.yml)
+[Power BI report (.pbix)](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi/blob/main/03_PowerBI/MrDoors_Analytics_2020_2021.pbix) · [Project documentation](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi) · [Dashboard gallery](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi/tree/main/04_Dashboards) · [SQL](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi/tree/main/02_SQL) · [Data quality](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi/actions/workflows/data-quality.yml)
 
 ### 3. [Titanic — Beyond the Numbers](https://github.com/anton-shuleshov/titanic-survival-intelligence)
 
-**Python · R · SQL / SQLite · Statistical inference · Machine learning · Network analysis**
+**Python · R · SQL / SQLite · Power BI · DAX · Machine learning · Network analysis**
 
-A historical data investigation extending Inholland coursework into an interactive research portfolio: 1,309 passenger records, 26 charts, ticket-grain economics, missing-data bias, connected passenger groups, grouped model validation, calibration and explainability.
+A historical data investigation extending Inholland coursework into an interactive research portfolio: 1,309 passenger records, 26 charts, ticket-grain economics, missing-data bias, connected passenger groups, grouped model validation, calibration and explainability. Includes a 10-page Power BI report with two embarkation Shape Maps, a threshold laboratory, and disconnected model diagnostics. All ten pages and both maps rendered in Windows Desktop; the saved PBIX structure reconciles with the generated source.
 
 **Selected finding:** shared-ticket pairs have 74.5% observed outcome concordance versus 57.2% under conditional randomization. The project explores why related observations and data leakage matter for reliable prediction.
 
-[Research & code](https://github.com/anton-shuleshov/titanic-survival-intelligence) · [Interactive website](https://anton-shuleshov.github.io/titanic-survival-intelligence/) · [Embarkation map](https://anton-shuleshov.github.io/titanic-survival-intelligence/map.html) · [Automated checks](https://github.com/anton-shuleshov/titanic-survival-intelligence/actions)
+[Power BI report (.pbix)](https://github.com/anton-shuleshov/titanic-survival-intelligence/blob/main/powerbi/Titanic.pbix) · [Research & code](https://github.com/anton-shuleshov/titanic-survival-intelligence) · [Interactive website](https://anton-shuleshov.github.io/titanic-survival-intelligence/) · [Embarkation map](https://anton-shuleshov.github.io/titanic-survival-intelligence/map.html) · [Automated checks](https://github.com/anton-shuleshov/titanic-survival-intelligence/actions)
 
 ## Earlier projects — learning portfolio
 
-| Project | Business or analytical focus | Tools |
-| --- | --- | --- |
-| [Sales Performance Dashboard](https://github.com/anton-shuleshov/powerbi-sales-performance-dashboard) | Sales, gross margin, regional performance, discount and customer KPIs | Power BI, Power Query, DAX |
-| [Music Store Intelligence](https://github.com/anton-shuleshov/music-store-commercial-intelligence) | Three-page commercial, customer and catalog analysis; revenue logic validation | Power BI, Power Query, DAX |
-| [European National Anthems](https://github.com/anton-shuleshov/european-national-anthems-analytics) | Four-country text analysis, word-frequency metrics and cross-language interpretation | Hadoop, Pig, Hive, Power BI |
+| Project | Business or analytical focus | Tools | Report |
+| --- | --- | --- | --- |
+| [Sales Performance Dashboard](https://github.com/anton-shuleshov/powerbi-sales-performance-dashboard) | Sales, gross margin, regional performance, discount and customer KPIs | Power BI, Power Query, DAX | [PBIX](https://github.com/anton-shuleshov/powerbi-sales-performance-dashboard/blob/main/Sales_Perfomance_Portfolio.pbix) |
+| [Music Store Intelligence](https://github.com/anton-shuleshov/music-store-commercial-intelligence) | Three-page commercial, customer and catalog analysis; revenue logic validation | Power BI, Power Query, DAX | [PBIX](https://github.com/anton-shuleshov/music-store-commercial-intelligence/blob/main/1.pbix) |
+| [European National Anthems](https://github.com/anton-shuleshov/european-national-anthems-analytics) | Four-country text analysis, word-frequency metrics and cross-language interpretation | Hadoop, Pig, Hive, Power BI | [PBIX](https://github.com/anton-shuleshov/european-national-anthems-analytics/blob/main/EuropeanAnthems.pbix) |
 
 These earlier educational portfolio cases preserve the progression of my analytics training. Their original analytical results remain unchanged; maintenance focuses on documentation and reproducibility. Report previews are static; editable Power BI files can be opened in Power BI Desktop where the complete project is available.
+
+## Portfolio delivery and quality checks
+
+Six public analytics projects, all with downloadable Power BI reports. The three featured projects have automated numerical or report-structure verification; the earlier learning projects have read-only file-integrity checks. The two research websites and four native maps in the two flagship research reports complement the business dashboards.
+
+| Project | Verification evidence |
+| --- | --- |
+| Housing | [CBS baseline, PBIX/PBIP consistency and data checks](https://github.com/anton-shuleshov/dutch-housing-market-intelligence/actions/workflows/data-quality.yml) · [R build](https://github.com/anton-shuleshov/dutch-housing-market-intelligence/actions/workflows/r-report-build.yml) |
+| Titanic | [Python, model outputs and PBIX/PBIP consistency](https://github.com/anton-shuleshov/titanic-survival-intelligence/actions/workflows/data-quality.yml) · [Independent R checks](https://github.com/anton-shuleshov/titanic-survival-intelligence/actions/workflows/r-report-build.yml) |
+| Mr.Doors | [Financial and data reconciliation](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi/actions/workflows/data-quality.yml) |
+| Music Store | [File and editable project checks](https://github.com/anton-shuleshov/music-store-commercial-intelligence/actions/workflows/portfolio-integrity.yml) |
+| Sales Performance | [Binary and workbook integrity](https://github.com/anton-shuleshov/powerbi-sales-performance-dashboard/actions/workflows/portfolio-integrity.yml) |
+| National Anthems | [CSV counts and source project integrity](https://github.com/anton-shuleshov/european-national-anthems-analytics/actions/workflows/portfolio-integrity.yml) |
+
+These checks have distinct scopes. Automated file checks do not execute Power BI DAX or prove data rights, and the historical PBIX/PBIP variants are not claimed to be identical. See individual project documentation for limitations and Desktop acceptance steps.
 
 ## Skills and evidence
 
