@@ -26,7 +26,7 @@ An end-to-end public-data study of housing affordability and access in Noord-Hol
 
 **Power BI · SQL · DAX · Business Performance**
 
-An eight-page portfolio case developed in 2026 for a 2020–2021 reporting scenario, drawing on my previous commercial experience. Covers sales, profitability, budgets, customer intelligence, marketing, operations and tenders. Includes SQL analysis, a SQLite database, KPI definitions and automated data reconciliation. The provenance and redistribution rights of the underlying case data require confirmation.
+An eight-page portfolio case developed in 2026 for a 2020–2021 reporting scenario, drawing on my previous commercial experience. Covers sales, profitability, budgets, customer intelligence, marketing, operations and tenders. Includes SQL analysis, a SQLite database, KPI definitions and automated data reconciliation. The case uses commercial portfolio data supplied by the author, who confirms permission to publish it.
 
 [Project documentation](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi) · [Dashboard gallery](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi/tree/main/04_Dashboards) · [SQL](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi/tree/main/02_SQL) · [Data quality](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi/actions/workflows/data-quality.yml)
 
