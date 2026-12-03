@@ -20,7 +20,7 @@ An end-to-end public-data study of housing affordability and access in Noord-Hol
 
 **Selected finding:** the provincial average transaction-price-to-median-disposable-household-income ratio reached 11.6 in 2025, compared with 9.7 nationally.
 
-[Live website](https://anton-shuleshov.github.io/dutch-housing-market-intelligence/) · [Interactive atlas](https://anton-shuleshov.github.io/dutch-housing-market-intelligence/atlas.html) · [Municipality explorer](https://anton-shuleshov.github.io/dutch-housing-market-intelligence/explorer.html) · [Code & methodology](https://github.com/anton-shuleshov/dutch-housing-market-intelligence) · [Data quality](https://github.com/anton-shuleshov/dutch-housing-market-intelligence/actions/workflows/data-quality.yml)
+[Live website](https://anton-shuleshov.github.io/dutch-housing-market-intelligence/) · [Interactive atlas](https://anton-shuleshov.github.io/dutch-housing-market-intelligence/atlas.html) · [Municipality explorer](https://anton-shuleshov.github.io/dutch-housing-market-intelligence/explorer.html) · [Interactive municipal map](https://anton-shuleshov.github.io/dutch-housing-market-intelligence/map.html) · [Code & methodology](https://github.com/anton-shuleshov/dutch-housing-market-intelligence) · [Data quality](https://github.com/anton-shuleshov/dutch-housing-market-intelligence/actions/workflows/data-quality.yml)
 
 ### 2. [Mr.Doors — Commercial Intelligence & Business Performance](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi)
 
@@ -38,7 +38,7 @@ A historical data investigation extending Inholland coursework into an interacti
 
 **Selected finding:** shared-ticket pairs have 74.5% observed outcome concordance versus 57.2% under conditional randomization. The project explores why related observations and data leakage matter for reliable prediction.
 
-[Research & code](https://github.com/anton-shuleshov/titanic-survival-intelligence) · [Interactive website (once Pages is deployed)](https://anton-shuleshov.github.io/titanic-survival-intelligence/) · [Automated checks](https://github.com/anton-shuleshov/titanic-survival-intelligence/actions)
+[Research & code](https://github.com/anton-shuleshov/titanic-survival-intelligence) · [Interactive website](https://anton-shuleshov.github.io/titanic-survival-intelligence/) · [Embarkation map](https://anton-shuleshov.github.io/titanic-survival-intelligence/map.html) · [Automated checks](https://github.com/anton-shuleshov/titanic-survival-intelligence/actions)
 
 ## Earlier projects — learning portfolio
 
@@ -57,6 +57,7 @@ These earlier educational portfolio cases preserve the progression of my analyti
 | Business intelligence | KPI design, Power BI, Power Query, DAX, reporting and data storytelling |
 | Data analysis | R, dplyr, ggplot2, SQL, SQLite, descriptive analysis and scenario modelling |
 | Data preparation & quality | Excel, relational and dimensional models, Python validation, CBS API ingestion |
+| Spatial analytics | Interactive choropleth maps, geographic joins by CBS code, port-level comparison and geographic data visualization |
 | Predictive analytics | Grouped cross-validation, logistic regression, tree ensembles, calibration, linear SHAP and network analysis |
 | Reproducible delivery | R Markdown, Git/GitHub, automated checks, GitHub Pages |
 | Big data coursework | Hadoop, Apache Pig, HiveQL |
