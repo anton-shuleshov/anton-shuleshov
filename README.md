@@ -12,15 +12,15 @@ Currently studying **Post-HBO Big Data Business Analist at Inholland Academy**. 
 
 ### 1. [Dutch Housing Market Intelligence](https://github.com/anton-shuleshov/dutch-housing-market-intelligence)
 
-**R · SQL / SQLite · Python · CBS API · GitHub Actions · Power BI model**
+**R · SQL / SQLite · Python · CBS API · GitHub Actions · Power BI · DAX**
 
 [![Housing transaction price trends](https://raw.githubusercontent.com/anton-shuleshov/dutch-housing-market-intelligence/main/assets/housing-trend.svg)](https://anton-shuleshov.github.io/dutch-housing-market-intelligence/)
 
-An end-to-end public-data study of housing affordability and access in Noord-Holland: 44 municipalities, provincial and national benchmarks, 506 region-year observations, 2015–2025 with separate 2026 market updates. Includes a multilingual atlas, financing simulator, reproducible reports, scheduled CBS ingestion and automated quality checks.
+An end-to-end public-data study of housing affordability and access in Noord-Holland: 44 municipalities, provincial and national benchmarks, 506 region-year observations, 2015–2025 with separate 2026 market updates. Includes a multilingual atlas, financing simulator, reproducible reports, scheduled CBS ingestion, automated quality checks and a seven-page Power BI report with two native municipal maps. All seven pages and both maps rendered in Windows Desktop.
 
 **Selected finding:** the provincial average transaction-price-to-median-disposable-household-income ratio reached 11.6 in 2025, compared with 9.7 nationally.
 
-[Live website](https://anton-shuleshov.github.io/dutch-housing-market-intelligence/) · [Interactive atlas](https://anton-shuleshov.github.io/dutch-housing-market-intelligence/atlas.html) · [Municipality explorer](https://anton-shuleshov.github.io/dutch-housing-market-intelligence/explorer.html) · [Interactive municipal map](https://anton-shuleshov.github.io/dutch-housing-market-intelligence/map.html) · [Code & methodology](https://github.com/anton-shuleshov/dutch-housing-market-intelligence) · [Data quality](https://github.com/anton-shuleshov/dutch-housing-market-intelligence/actions/workflows/data-quality.yml)
+[Live website](https://anton-shuleshov.github.io/dutch-housing-market-intelligence/) · [Interactive atlas](https://anton-shuleshov.github.io/dutch-housing-market-intelligence/atlas.html) · [Municipality explorer](https://anton-shuleshov.github.io/dutch-housing-market-intelligence/explorer.html) · [Interactive municipal map](https://anton-shuleshov.github.io/dutch-housing-market-intelligence/map.html) · [Power BI report (.pbix)](https://github.com/anton-shuleshov/dutch-housing-market-intelligence/blob/main/powerbi/Housing_Market_Intelligence_2026.pbix) · [Code & methodology](https://github.com/anton-shuleshov/dutch-housing-market-intelligence) · [Data quality](https://github.com/anton-shuleshov/dutch-housing-market-intelligence/actions/workflows/data-quality.yml)
 
 ### 2. [Mr.Doors — Commercial Intelligence & Business Performance](https://github.com/anton-shuleshov/mrdoors-commercial-intelligence-powerbi)
 
